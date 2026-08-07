@@ -1,0 +1,45 @@
+/* This targets the entire page background and default text */
+body {
+    background-color: #1a1a1a;
+    color: #ffffff;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    margin: 0;
+}
+
+/* This styles your main heading */
+h1 {
+    color: #4da6ff;
+    font-size: 3rem;
+    margin-bottom: 10px;
+}
+
+/* This styles your paragraph text */
+p {
+    font-size: 1.2rem;
+    color: #cccccc;
+    max-width: 600px;
+    text-align: center;
+    line-height: 1.6;
+}
+
+/* Let's add a cool interactive button just for fun! */
+button {
+    margin-top: 20px;
+    padding: 10px 25px;
+    font-size: 1.1rem;
+    background-color: #4da6ff;
+    color: #1a1a1a;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #ffffff;
+}
